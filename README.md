@@ -1,17 +1,21 @@
-# Twitter CLI
+# Twitter / X CLI: search and scrape tweets from your terminal
+
+[![Twitter / X CLI: search and scrape tweets from your terminal](docs/og-image.png)](https://spacecorps.github.io/Twitter-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Twitter-Cli?color=blue&label=version)](https://github.com/SpaceCorps/Twitter-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Twitter-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Twitter-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Twitter-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for searching and scraping Twitter/X via Apify (actor `apidojo~tweet-scraper`). Built in Rust 2024 for developers and autonomous AI workflows.
+**Twitter CLI** is a command-line tool that searches and scrapes Twitter / X through [Apify](https://apify.com) (actor `apidojo~tweet-scraper`). Collect tweets, user timelines and full threads as clean YAML or JSON for scripts and AI agents. It is one native Rust binary; you need an Apify API token.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/Twitter-Cli/) · [AI agent guide](https://spacecorps.github.io/Twitter-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-3ms Startup**: Compiled as a native static binary with zero runtime dependencies. Executes in ~1–3 ms with no interpreter startup delays.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: `twitter login` securely saves your Apify token to native OS vaults (macOS Keychain, Linux Secret Service / Keyutils, Windows DPAPI).
 - 🔍 **Full Twitter Search & Scrape**: Search tweets by keyword, hashtag, or mention with filters (language, verified, media, date ranges). Scrape profiles, user timelines, and full tweet threads.
 - 🤖 **AI Agent Native**: Machine-readable `--json` output, human-friendly YAML default, standardized error envelopes with stable exit codes, and embedded `agent-readme` documentation.
@@ -136,6 +140,19 @@ twitter scrape "https://x.com/username/status/123456789"
 - **About Project**: [about.html](docs/about.html)
 - **Contact & Support**: [contact.html](docs/contact.html)
 - **Privacy Policy**: [privacy.html](docs/privacy.html)
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [LinkedIn CLI](https://github.com/SpaceCorps/Linkedin-Cli) | Fetch profiles and extract posts via Apify. |
+| [TikTok CLI](https://github.com/SpaceCorps/TikTok-Cli) | Profiles, videos, hashtags and search results via Apify. |
+| [YouTube CLI](https://github.com/SpaceCorps/Youtube-Cli) | Videos, channels, playlists and search results via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
