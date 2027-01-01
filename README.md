@@ -158,4 +158,4 @@ See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [Spac
 
 ## License
 
-MIT License. Copyright (c) 2026 SpaceCorps. See [LICENSE](LICENSE) for details.
+MIT License. Copyright (c) 2027 SpaceCorps. See [LICENSE](LICENSE) for details.
